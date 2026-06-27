@@ -1,0 +1,102 @@
+# ─────────────────────────────────────────────────────────────
+# Intel/Altera Quartus Prime — generated build output
+# ─────────────────────────────────────────────────────────────
+db/
+incremental_db/
+greybox_tmp/
+simulation/
+output_files/
+qdb/
+.qsys_edit/
+*_sim/
+
+# Compilation / fitting / timing reports & summaries
+*.rpt
+*.summary
+*.smsg
+*.qmsg
+*.pin
+*.map
+*.done
+*.jdi
+*.sld
+*.ddb
+*.qws
+*.qdf
+*.cdf
+*.tlog
+*.eqn
+*.cnf
+*.cnx
+*.cnxerr
+
+# Programming / bitstream / simulation binaries
+*.pof
+*.sof
+*.jic
+*.rbf
+*.qpg
+output_file.jic
+output_file.map
+
+# Editor / tool scratch & logs
+*.bak
+*.bak[0-9]
+undo_redo.txt
+qmegawiz_errors_log.txt
+sopc_builder_log.txt
+c5_pin_model_dump.txt
+PLLJ_PLLSPE_INFO.txt
+serv_req_info.txt
+*.lst
+*.qarlog
+
+# ─────────────────────────────────────────────────────────────
+# ModelSim / QuestaSim — compiled simulation libraries & logs
+# (testbench *sources* are kept; only the compiled work/ is dropped)
+# ─────────────────────────────────────────────────────────────
+work/
+transcript
+vsim.wlf
+*.wlf
+*.mpf
+*.qtl
+*.qdb
+*.cr.mti
+
+# ─────────────────────────────────────────────────────────────
+# Visual Studio (SRecord_to_MIF_Converter helper tool)
+# ─────────────────────────────────────────────────────────────
+.vs/
+*.ncb
+ipch/
+Debug/
+Release/
+x64/
+*.ipch
+*.sdf
+*.VC.db
+*.user
+*.suo
+*.obj
+*.pdb
+*.exe
+*.dll
+*.ilk
+*.tlog
+
+# ─────────────────────────────────────────────────────────────
+# Third-party tools bundled with the original download
+# (kept locally, not part of this project's source)
+# ─────────────────────────────────────────────────────────────
+Ide68k/
+hyperterminal/
+ClockGen_sim/
+IDE68k - Getting Started.pdf
+*.lnk
+
+# ─────────────────────────────────────────────────────────────
+# OS noise
+# ─────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
